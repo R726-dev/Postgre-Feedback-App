@@ -11,7 +11,7 @@ export const FeedbackProvider = ({ children }) => {
         edit: false
     })
 
-    const API_URL = 'http://localhost:5000/api/feedback'
+    const API_URL = 'https://postgre-feedback-app.onrender.com'
 
     useEffect(() => {
         fetchFeedback()
