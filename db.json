@@ -1,0 +1,15 @@
+{
+  "feedback": [
+    {
+      "text": "this is the feedback item",
+      "rating": 10,
+      "id": "T73CeiJn42I"
+    },
+    {
+      "text": "Hello! Welcome to the  React App",
+      "rating": 10,
+      "id": "sFgMqWK0tWg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
