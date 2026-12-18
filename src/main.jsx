@@ -4,7 +4,7 @@ import {BrowserRouter} from 'react-router-dom'
 import './index.css'
 import FeedApp from './feedback-app.jsx'
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter basename='/Feedback-App'>
+  <BrowserRouter basename='/Postgre-Feedback-App'>
      <FeedApp />
   </BrowserRouter>
 )
